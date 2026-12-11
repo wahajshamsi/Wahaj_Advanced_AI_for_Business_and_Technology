@@ -24,3 +24,5 @@ https://colab.research.google.com/drive/1LepQT_Rh6EWl5VWhAL7CxAiXd4d8kcyP?usp=sh
 Project 7<br>
 https://colab.research.google.com/drive/1GfaUXTE9eHY66fZP4aFhOlWOeYfZeFCk?usp=sharing<br>
 
+ALL PROJECTS COMBINED<br>
+https://drive.google.com/drive/folders/1OhtTxoqB6ac4_ubOVoNjWCSua-iVGvfY?usp=drive_link<br>
